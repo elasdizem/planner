@@ -1,0 +1,23 @@
+{
+  "name": "Planner 2027",
+  "short_name": "Planner",
+  "description": "Central pessoal de organização para o ano de 2027.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1f0f16",
+  "theme_color": "#1f0f16",
+  "categories": ["productivity", "lifestyle"],
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icones/recorte-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Tarefas", "url": "./tarefas", "icons": [{ "src": "icones/icone-192.png", "sizes": "192x192" }] },
+    { "name": "Calendário", "url": "./calendario", "icons": [{ "src": "icones/icone-192.png", "sizes": "192x192" }] },
+    { "name": "Hábitos", "url": "./habitos", "icons": [{ "src": "icones/icone-192.png", "sizes": "192x192" }] },
+    { "name": "Anotações", "url": "./notas", "icons": [{ "src": "icones/icone-192.png", "sizes": "192x192" }] }
+  ]
+}

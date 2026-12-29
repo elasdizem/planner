@@ -1,0 +1,1 @@
+import{At as e,kn as t,pn as n}from"./index-D48DtbaH.js";var r={name:`arrow-left`,size:24,node:[[`path`,{d:`m12 19-7-7 7-7`,key:`1l729n`}],[`path`,{d:`M19 12H5`,key:`x3x0zl`}]]};r.node;var i=e(r);function a(){let e=n();return(n={})=>e(`/notas/${t(`notes`,n).id}`)}export{i as n,a as t};
